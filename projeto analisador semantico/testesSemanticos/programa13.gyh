@@ -1,0 +1,9 @@
+#Condicao nao booleana
+:DEC
+idade:INT
+
+:PROG
+SE idade + 10 ENTAO
+INI
+IMPRIMIR idade
+FIM

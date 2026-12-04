@@ -1,0 +1,10 @@
+#Expressao booleana valida
+:DEC
+idade:INT
+altura:REAL
+
+:PROG
+SE idade > 18 E altura < 2.0 ENTAO
+INI
+IMPRIMIR "Permitido"
+FIM

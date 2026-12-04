@@ -1,0 +1,7 @@
+#Declaracao duplicada
+:DEC
+idade:INT
+idade:REAL
+
+:PROG
+IMPRIMIR idade

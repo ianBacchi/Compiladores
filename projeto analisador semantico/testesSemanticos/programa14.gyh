@@ -1,0 +1,8 @@
+#Multiplos erros semanticos
+:DEC
+idade:INT
+
+:PROG
+altura := 10
+idade := "texto"
+peso := 70
